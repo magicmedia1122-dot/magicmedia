@@ -7,10 +7,7 @@ import {
   Leaf, 
   Star, 
   ArrowRight,
-  CheckCircle,
-  Users,
-  Award,
-  Clock
+  Award
 } from 'lucide-react'
 import HeroLogo from '../components/HeroLogo'
 

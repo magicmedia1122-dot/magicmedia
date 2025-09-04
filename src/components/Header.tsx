@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Phone, Mail, ShoppingCart, Star, Award, Truck } from 'lucide-react'
+import { Menu, X, Phone, Mail, Star, Award, Truck } from 'lucide-react'
 import Logo from './Logo'
 
 const Header = () => {

@@ -3,7 +3,6 @@ import { motion } from 'framer-motion'
 import { 
   Package, 
   Search, 
-  Filter, 
   Star, 
   ShoppingCart,
   Eye,
