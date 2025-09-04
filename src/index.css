@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-magic-pink to-magic-orange hover:from-magic-pink-light hover:to-magic-orange-light text-white font-semibold py-3 px-6 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-100 hover:bg-gray-200 text-magic-blue font-semibold py-3 px-6 rounded-lg border-2 border-magic-blue transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-gray-100 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6;
+  }
+  
+  .magic-gradient {
+    @apply bg-gradient-to-br from-magic-pink via-magic-blue to-magic-orange;
+  }
+  
+  .magic-gradient-reverse {
+    @apply bg-gradient-to-br from-magic-orange via-magic-green to-magic-pink;
+  }
+
+  .premium-card {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-magic-pink/20 hover:-translate-y-2;
+  }
+
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-magic-pink via-magic-blue to-magic-orange bg-clip-text text-transparent;
+  }
+}
